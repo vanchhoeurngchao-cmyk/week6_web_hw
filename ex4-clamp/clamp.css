@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.green {
+  background-color: #c8e000;
+  color: black;
+  text-align: center;
+  padding: 20px;
+  width: clamp(300px, 100%, 800px);
+  height: clamp(150px, 90%, 90%);
+}
